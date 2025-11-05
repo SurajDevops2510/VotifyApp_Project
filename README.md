@@ -1,4 +1,4 @@
-# 🗳️ VOTIFY: Automated CI/CD for the Voting App
+# 🗳️ VOTIFY: Automated CI/CD for the Voting App Project
 
 This project implements a robust, secure, and fully automated Continuous Integration and Continuous Delivery (CI/CD) pipeline for the Docker Example Voting App, utilizing **Azure DevOps** for orchestration and **Azure Kubernetes Service (AKS)** for deployment.
 
